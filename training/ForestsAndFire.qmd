@@ -104,7 +104,7 @@ out <- setupProject(
   ),
   params = list(
     .globals = list(
-      dataYear = 2011, #will get kNN 2011 data, and NTEMS 2011 landcover
+      dataYear = 2010, # SCANFI biomass and species for 2010 (SCANFI has every 5th year), and NTEMS 2010 landcover
       sppEquivCol = "LandR",
       .plots = c("png"),
       .useCache = c(".inputObjects", "init")
